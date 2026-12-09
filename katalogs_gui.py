@@ -7,6 +7,7 @@ katalogs = [
     {"nosaukums": "The Witcher 3", "tips": "Spēle", "zanrs": "RPG", "vertejums": 10, "statuss": "Pabeigts"},
     {"nosaukums": "Dune: Part Two", "tips": "Filma", "zanrs": "Sci-Fi", "vertejums": 0, "statuss": "Plānots"},
     {"nosaukums": "Minecraft", "tips": "Spēle", "zanrs": "Sandbox", "vertejums": 8, "statuss": "Pabeigts"}
+    {"nosaukums": "Cyberpunk", "tips": "Spēle", "zanrs": "RPG", "vertejums": 10, "statuss": "Pabeigts"}
 ]
 
 def atjaunot_sarakstu():
